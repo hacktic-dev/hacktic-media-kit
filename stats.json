@@ -1,12 +1,12 @@
 {
   "subscribers": 11400,
-  "views28Days": 50331,
-  "lifetimeViews": 1649960,
-  "analyticsEndDate": "2026-12-01",
-  "updatedAt": "2026-12-02T07:09:23Z",
+  "views28Days": 50240,
+  "lifetimeViews": 1651162,
+  "analyticsEndDate": "2026-12-02",
+  "updatedAt": "2026-12-03T11:54:56Z",
   "videos": {
-    "track-playstation": 536195,
-    "track-blender": 168115,
-    "track-voxel": 148111
+    "track-playstation": 536485,
+    "track-blender": 168239,
+    "track-voxel": 148285
   }
 }
